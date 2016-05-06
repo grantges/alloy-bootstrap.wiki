@@ -1,6 +1,4 @@
-# Alloy-Bootstrap v2.0
-
-> This branch should be considered work in progress.
+_This branch should be considered work in progress._
 
 The `alloy-bootstrap` project is a combination theme and widget library for use with Appcelerator Titanium and the Alloy Development Framework.
 
